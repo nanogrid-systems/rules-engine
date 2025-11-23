@@ -1,0 +1,3 @@
+service: rules-engine
+dependencies:
+  - session-service
